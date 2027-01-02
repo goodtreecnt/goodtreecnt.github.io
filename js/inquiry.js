@@ -1,9 +1,9 @@
 /* GT-CnT — inquiry modal + contact form
    Formspree form ID below is confirmed and active — submissions go
-   straight to gtcosmed@gmail.com via Formspree, no mailto fallback needed. */
+   straight to info@gt-cnt.com via Formspree, no mailto fallback needed. */
 const FORMSPREE_ID = 'xjgjplrg';
 const FORMSPREE_CONFIGURED = true;
-const TO_EMAIL = 'gtcosmed@gmail.com';
+const TO_EMAIL = 'info@gt-cnt.com';
 
 async function sendInquiry(fields, subject, msgOk, msgErr, btn) {
   if (!FORMSPREE_CONFIGURED) {
